@@ -4,6 +4,12 @@ ElectroMart is a responsive mini e-commerce web application where users can expl
 
 Built using **HTML, CSS, and Vanilla JavaScript**, this project demonstrates fundamental front-end development concepts and dynamic user interactions.
 
+## 🌐 Live Demo
+
+Explore the live application:
+
+🔗 **[Visit ElectroMart – Live Demo](https://electromart-sand.vercel.app)**
+
 ## ✨ Features
 
 - **Dynamic Product Display:** Products are rendered dynamically using JavaScript.
@@ -34,26 +40,6 @@ ElectroMart/
 ├── script.js
 └── README.md
 ```
-
-## 🚀 Getting Started
-
-Follow these steps to run ElectroMart locally.
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/sriarjun2/electromart.git
-```
-
-**2. Navigate to the project folder**
-
-```bash
-cd electromart
-```
-
-**3. Open the project**
-
-Open `index.html` in your browser or use the Live Server extension in Visual Studio Code.
 
 ## 🛒 How It Works
 
